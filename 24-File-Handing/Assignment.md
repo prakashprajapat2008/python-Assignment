@@ -673,17 +673,36 @@ Neha Pass
 
 index.py
 
+with open("marks.txt", "r") as file:
+    data = file.readlines()
+    
+with open("result.txt", "w") as file:
+    for line in data:
+        if line.strip():
+            name, marks = line.split()
 
+            if int(marks) >= 40:
+                file.write(name + " Pass\n")
+            else:
+                file.write(name + " Fail\n")
 
 
 
 marks.txt
 
-
+Rahul 85
+Priya 39
+Amit 40
+Neha 92
 
 =>
 
+result.txt
 
+Rahul Pass
+Priya Fail
+Amit Pass
+Neha Pass
 
  ```
 
