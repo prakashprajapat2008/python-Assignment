@@ -20,9 +20,9 @@ Rahul
 
 index.py
 
-print(file.read())
 file.close()file = open("students.txt", "r", encoding="utf-8")
-
+print(file.read())
+file.close()
 
 students.txt
 
@@ -425,11 +425,21 @@ Assume the current working directory is `project/files` and `marks.txt` is insid
 **Your output:**
 
 ```python 
+file
+    index.py
+        with open("../data/marks.txt", "r") as file:
+            print(file.read())
+        file.close()
 
+data
+   marks.txt
+            85
+            95
 
 =>
 
-
+85
+95
 
  ```
 
@@ -701,10 +711,20 @@ Day 2: Learned file handling
 
 ```python 
 
+index.py
+
+with open("out.txt", "a") as file:
+    file.write("\nDay 2: Learned file handling")
+file.close()
+
+diary.txt
+
+Day 1: Learned Python
 
 =>
 
-
+Day 1: Learned Python
+Day 2: Learned file handling
 
  ```
 
