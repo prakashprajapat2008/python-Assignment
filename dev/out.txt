@@ -1,2 +1,0 @@
-Day 1: Learned PythonDay
-Day 2: Learned file handling
