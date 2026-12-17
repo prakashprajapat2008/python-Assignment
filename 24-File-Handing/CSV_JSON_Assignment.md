@@ -235,9 +235,35 @@ Average: 80.00
 
 ```python 
 
+index.py
+
+import csv
+
+total = 0
+count = 0
+with open('dev.csv', 'r', encoding='utf-8', newline='') as file:
+    reader = csv.DictReader(file)
+    for row in reader:
+        marks = int(row['marks'])
+        total += marks
+        count += 1
+print('Total:', total)
+if count > 0:
+    print('Average:{:.2f}'.format(total / count))
+else:
+    print('No student records')
+
+marks.csv
+
+name,marks
+Ravi,80
+Neha,90
+Amit,70
 
 =>
 
+Total: 240
+Average: 80.00
 
  ```
 
