@@ -116,9 +116,26 @@ id,name
 
 ```python 
 
+index.py
+
+import csv
+with open("dev.csv", "a", encoding="utf-8", newline="") as file:
+    writer = csv.writer(file)
+    file.write("\n103, Amit")
+file.close()
+
+employees.csv
+
+id,name
+101,Ravi
+102,Neha
 
 =>
 
+id,name
+101,Ravi
+102,Neha
+103,Amit
 
  ```
 
