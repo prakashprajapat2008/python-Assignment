@@ -1,7 +1,6 @@
-import json
-
-with open('out.json', 'r', encoding='utf-8') as file:
-    student = json.load(file)
-
-print(student['name'][0])
-print(student['marks'][1])
+with open("marks.txt", "r") as file:
+        data = file.read()
+        with open("marks.txt", "a") as file:
+                    if data != "" and not data.endswith("\n"):
+                            file.write("\n")
+                            file.write("Day 2: Learned file handling" + "\n")
