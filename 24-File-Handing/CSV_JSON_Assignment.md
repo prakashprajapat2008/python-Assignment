@@ -317,6 +317,16 @@ Neha,92
 ]
 ```
 
+**Your output:**
+
+```python 
+
+
+=>
+
+
+ ```
+
 ### 12. Convert JSON to CSV
 
 **Problem statement:** Read `employees.json` and create `employees.csv` with the columns `id,name,department` in that order. Preserve the order of records and include the header even for an empty JSON list.
@@ -334,6 +344,16 @@ id,name,department
 101,Ravi,IT
 102,Neha,HR
 ```
+
+**Your output:**
+
+```python 
+
+
+=>
+
+
+ ```
 
 ### 13. Generate a Department-wise Salary Summary
 
