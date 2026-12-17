@@ -224,6 +224,16 @@ notebook
 Notebook: 50
 ```
 
+**Your output:**
+
+```python 
+
+
+=>
+
+
+ ```
+
 ### 9. Find the Highest Scoring Student from JSON
 
 **Problem statement:** Read the list of student dictionaries in `students.json`. Display every student tied for the highest marks, in original order. For an empty list, print `No students found`.
@@ -241,6 +251,16 @@ Notebook: 50
 Neha: 95
 Amit: 95
 ```
+
+**Your output:**
+
+```python 
+
+
+=>
+
+
+ ```
 
 ### 10. Update a JSON Record
 
