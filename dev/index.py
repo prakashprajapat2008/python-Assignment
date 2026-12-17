@@ -10,7 +10,7 @@ with open('dev.csv', 'r', encoding='utf-8', newline='') as file:
         count += 1
 print('Total:', total)
 if count > 0:
-    print('Average:{:.2f}'.format(total / count))
+    print('Average:',f"{total / count:.2f}")
 else:
     print('No student records')
 
