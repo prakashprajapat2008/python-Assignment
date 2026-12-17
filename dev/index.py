@@ -1,7 +1,6 @@
 import csv
-with open("dev.csv", "r", encoding="utf-8", newline="") as file:
-    reader = csv.DictReader(file)
-    for i in reader:
-        print(i["name"],":",i["marks"])
-        print(f"{i['name']}: {i['marks']}")
+with open("dev.csv", "w", encoding="utf-8", newline="") as file:
+    writer = csv.writer(file)
+    writer.writerow(['name', 'marks'])
+    writer.writerows([["Pen", 10], ["Notebook", 50], ["Pencil", 5]])
 file.close()

@@ -24,9 +24,28 @@ Amit: 76
 
 ```python 
 
+index.py
+
+import csv
+with open("dev.csv", "r", encoding="utf-8", newline="") as file:
+    reader = csv.DictReader(file)
+    for i in reader:
+        print(i["name"],":",i["marks"])
+        print(f"{i['name']}: {i['marks']}")
+file.close()
+
+student.csv
+
+name,marks
+Rahul,85
+Priya,92
+Amit,76
 
 =>
 
+Rahul: 85
+Priya: 92
+Amit: 76
 
  ```
 
@@ -51,9 +70,23 @@ Pencil,5
 
 ```python 
 
+index.py
+
+import csv
+with open("dev.csv", "w", encoding="utf-8", newline="") as file:
+    writer = csv.writer(file)
+    writer.writerow(['name', 'marks'])
+    writer.writerows([["Pen", 10], ["Notebook", 50], ["Pencil", 5]])
+file.close()
 
 =>
 
+products.csv
+
+name,price
+Pen,10
+Notebook,50
+Pencil,5
 
  ```
 
