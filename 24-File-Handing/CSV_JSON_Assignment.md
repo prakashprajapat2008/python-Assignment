@@ -20,6 +20,17 @@ Priya: 92
 Amit: 76
 ```
 
+**Your output:**
+
+```python 
+
+
+=>
+
+
+ ```
+
+
 ### 2. Create a CSV File
 
 **Problem statement:** Write the given product records into `products.csv`, including the header.
@@ -35,6 +46,16 @@ Pen,10
 Notebook,50
 Pencil,5
 ```
+
+**Your output:**
+
+```python 
+
+
+=>
+
+
+ ```
 
 ### 3. Append an Employee to a CSV File
 
