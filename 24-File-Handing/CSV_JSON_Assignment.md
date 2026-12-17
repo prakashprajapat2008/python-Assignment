@@ -79,6 +79,16 @@ id,name
 103,Amit
 ```
 
+**Your output:**
+
+```python 
+
+
+=>
+
+
+ ```
+
 ### 4. Read a JSON Dictionary
 
 **Problem statement:** Read `student.json` and display the student's name, age and course.
@@ -93,6 +103,16 @@ Name: Priya
 Age: 19
 Course: Python
 ```
+
+**Your output:**
+
+```python 
+
+
+=>
+
+
+ ```
 
 ### 5. Create a JSON File
 
