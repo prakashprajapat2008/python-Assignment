@@ -375,6 +375,16 @@ Priya,HR,35000
 }
 ```
 
+**Your output:**
+
+```python 
+
+
+=>
+
+
+ ```
+
 ### 14. Generate a Student Result Report
 
 **Problem statement:** Read `results.json`. Calculate each student's total, average and result. A student passes only if every subject has marks greater than or equal to 40. Write the report to `report.csv` with averages formatted to two decimal places. Each student has at least one subject.
@@ -394,6 +404,16 @@ Ravi,150,75.00,Pass
 Neha,180,90.00,Pass
 Amit,110,55.00,Fail
 ```
+
+**Your output:**
+
+```python 
+
+
+=>
+
+
+ ```
 
 ### 15. Generate a Product-wise Sales Report
 
@@ -423,3 +443,13 @@ P101,5
     "total_revenue": 180
 }
 ```
+
+**Your output:**
+
+```python 
+
+
+=>
+
+
+ ```
