@@ -134,6 +134,17 @@ profile = {"name": "Ravi", "skills": ["Python", "Git"], "active": True}
 }
 ```
 
+**Your output:**
+
+```python 
+
+
+=>
+
+
+ ```
+
+
 ## Intermediate Questions
 
 ### 6. Calculate Total and Average Marks from CSV
