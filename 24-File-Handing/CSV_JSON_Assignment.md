@@ -164,6 +164,16 @@ Total: 240
 Average: 80.00
 ```
 
+**Your output:**
+
+```python 
+
+
+=>
+
+
+ ```
+
 ### 7. Filter Passed Students into a New CSV File
 
 **Problem statement:** Read `students.csv` and write students with marks greater than or equal to 40 into `passed.csv`. Include the header even if nobody passes.
@@ -183,6 +193,16 @@ Neha,90
 Amit,40
 Priya,65
 ```
+
+**Your output:**
+
+```python 
+
+
+=>
+
+
+ ```
 
 ### 8. Search for a Product in a CSV File
 
