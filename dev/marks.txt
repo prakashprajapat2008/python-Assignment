@@ -1,2 +1,4 @@
-Day 1: Learned Python
-Day 2: Learned file handling 
+name,marks
+Ravi,80
+Neha,90
+Amit,70
