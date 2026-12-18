@@ -559,9 +559,35 @@ id,name,department
 
 ```python 
 
+index.py
+
+import json
+import csv
+
+with open("out.json", "r") as f:
+    data = json.load(f)
+
+with open("employees.csv", "w", newline="") as f:
+    writer = csv.DictWriter(f, fieldnames=["id", "name", "department"])
+
+    writer.writeheader()
+    writer.writerows(data)
+
+employees.json
+
+[
+    {"id": 101, "name": "Ravi", "department": "IT"},
+    {"id": 102, "name": "Neha", "department": "HR"}
+]
+
 
 =>
 
+employees.csv
+
+id,name,department
+101,Ravi,IT
+102,Neha,HR
 
  ```
 

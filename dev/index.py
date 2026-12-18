@@ -1,10 +1,11 @@
-import csv
 import json
+import csv
 
-with open("dev.csv", "r") as f:
-    data = list(csv.DictReader(f))
-for row in data:
-    row["marks"] = int(row["marks"])
+with open("out.json", "r") as f:
+    data = json.load(f)
 
-with open("students.json", "w") as f:
-    json.dump(data, f, indent=4)
+with open("employees.csv", "w", newline="") as f:
+    writer = csv.DictWriter(f, fieldnames=["id", "name", "department"])
+
+    writer.writeheader()
+    writer.writerows(data)
