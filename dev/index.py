@@ -17,5 +17,4 @@ with open("report.csv", "w", newline="") as f:
             result = "Pass"
         else:
             result = "Fail"
-
         writer.writerow([student["name"], total, f"{avg:.2f}", result])
