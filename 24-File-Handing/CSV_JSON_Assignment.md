@@ -422,9 +422,29 @@ Amit: 95
 
 ```python 
 
+index.py
+
+import json
+m = 0
+with open("out.json","r",encoding="utf-8",newline="") as file:
+    a=json.load(file)
+    m = a[0]["marks"]
+    for i in a:  
+        if int(i['marks'])>m:
+                print(f"{i['name']}: {i['marks']}")
+
+students.json
+
+[
+    {"name": "Ravi", "marks": 85},
+    {"name": "Neha", "marks": 95},
+    {"name": "Amit", "marks": 95}
+]
 
 =>
 
+Neha: 95
+Amit: 95
 
  ```
 

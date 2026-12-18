@@ -1,2 +1,5 @@
-[{"name": "Priya", "age": 19, "course": "Python"},
-{"name": "Priya", "age": 19, "course": "Python"}]
+[
+    {"name": "Ravi", "marks": 85},
+    {"name": "Neha", "marks": 95},
+    {"name": "Amit", "marks": 95}
+]
