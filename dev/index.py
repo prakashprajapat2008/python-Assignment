@@ -1,10 +1,13 @@
-import json
+import csv
 
-with open('out.json', 'r', encoding='utf-8') as file:
-    students = json.load(file)
+with open("dev.csv", "r", newline="") as file:
+    reader = csv.DictReader(file)
 
-for student in students:
-    for key, value in student.items():
-        print(f"{key.title()}: {value}")
-    print()
+    with open("passed.csv", "w", newline="") as f:
+        writer = csv.DictWriter(f, fieldnames=["name", "marks"])
 
+        writer.writeheader()
+
+        for row in reader:
+            if int(row["marks"]) >= 40:
+                writer.writerow(row)

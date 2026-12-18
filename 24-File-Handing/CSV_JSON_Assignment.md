@@ -308,9 +308,38 @@ Priya,65
 
 ```python 
 
+index.py
+
+import csv
+
+with open("dev.csv", "r", newline="") as file:
+    reader = csv.DictReader(file)
+
+    with open("passed.csv", "w", newline="") as f:
+        writer = csv.DictWriter(f, fieldnames=["name", "marks"])
+
+        writer.writeheader()
+
+        for row in reader:
+            if int(row["marks"]) >= 40:
+                writer.writerow(row)
+
+students.csv
+
+name,marks
+Ravi,35
+Neha,90
+Amit,40
+Priya,65
 
 =>
 
+passed.csv
+
+name,marks
+Neha,90
+Amit,40
+Priya,65
 
  ```
 
