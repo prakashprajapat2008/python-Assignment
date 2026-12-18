@@ -1,13 +1,14 @@
 import csv
 
+p = input("Enter product name => ")
+f = False
 with open("dev.csv", "r", newline="") as file:
     reader = csv.DictReader(file)
 
-    with open("passed.csv", "w", newline="") as f:
-        writer = csv.DictWriter(f, fieldnames=["name", "marks"])
-
-        writer.writeheader()
-
-        for row in reader:
-            if int(row["marks"]) >= 40:
-                writer.writerow(row)
+    for i in reader:
+        if i["name"].lower() == p.lower():
+            print(i["name"] + ": " + i["price"])
+            f = True
+            break
+if not f:
+    print("Product not found")

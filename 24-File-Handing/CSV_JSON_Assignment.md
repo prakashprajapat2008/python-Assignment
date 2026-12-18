@@ -315,7 +315,7 @@ import csv
 with open("dev.csv", "r", newline="") as file:
     reader = csv.DictReader(file)
 
-    with open("passed.csv", "w", newline="") as f:
+    with open("passed.csv", "w", newline="") as Dp:
         writer = csv.DictWriter(f, fieldnames=["name", "marks"])
 
         writer.writeheader()
@@ -367,9 +367,36 @@ Notebook: 50
 
 ```python 
 
+index.py
+
+import csv
+
+p = input("Enter product name => ")
+f = False
+with open("dev.csv", "r", newline="") as file:
+    reader = csv.DictReader(file)
+
+    for i in reader:
+        if i["name"].lower() == p.lower():
+            print(i["name"] + ": " + i["price"])
+            f = True
+            break
+if not f:
+    print("Product not found")
+
+products.csv
+
+name,price
+Pen,10
+Notebook,50
+Bag,500
+
+User input:
+notebook
 
 =>
 
+Notebook: 50
 
  ```
 
