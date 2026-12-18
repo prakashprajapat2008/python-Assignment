@@ -1,17 +1,9 @@
-import csv
+import json
 
-total = 0
-count = 0
-with open('dev.csv', 'r', encoding='utf-8', newline='') as file:
-    reader = csv.DictReader(file)
-    for row in reader:
-        marks = int(row['marks'])
-        total += marks
-        count += 1
-print('Total:', total)
-if count > 0:
-    print('Average:',f"{total / count:.2f}")
-else:
-    print('No student records')
+with open('out.json', 'r', encoding='utf-8') as file:
+    student = json.load(file)
+print(f"Name: {student['name']}")
+print(f"Age: {student['age']}")
+print(f"Course: {student['course']}")
 
 
