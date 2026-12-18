@@ -507,9 +507,33 @@ Neha,92
 
 ```python 
 
+index.py
+
+import csv
+import json
+
+with open("dev.csv", "r") as f:
+    data = list(csv.DictReader(f))
+for row in data:
+    row["marks"] = int(row["marks"])
+
+with open("students.json", "w") as f:
+    json.dump(data, f, indent=4)
+
+students.csv
+
+name,marks
+Ravi,85
+Neha,92
 
 =>
 
+students.json
+
+[
+    {"name": "Ravi", "marks": 85},
+    {"name": "Neha", "marks": 92}
+]
 
  ```
 
