@@ -645,9 +645,46 @@ Amit,110,55.00,Fail
 
 ```python 
 
+index.py
+
+import json
+import csv
+
+with open("out.json", "r") as f:
+    data = json.load(f)
+
+with open("report.csv", "w", newline="") as f:
+    writer = csv.writer(f)
+    writer.writerow(["name", "total", "average", "result"])
+
+    for student in data:
+        marks = list(student["marks"].values())
+        total = sum(marks)
+        avg = total / len(marks)
+
+        if all(m >= 40 for m in marks):
+            result = "Pass"
+        else:
+            result = "Fail"
+
+        writer.writerow([student["name"], total, f"{avg:.2f}", result])
+
+results.json
+
+[
+    {"name": "Ravi", "marks": {"Python": 80, "Git": 70}},
+    {"name": "Neha", "marks": {"Python": 95, "Git": 85}},
+    {"name": "Amit", "marks": {"Python": 35, "Git": 75}}
+]
 
 =>
 
+report.csv
+
+name,total,average,result
+Ravi,150,75.00,Pass
+Neha,180,90.00,Pass
+Amit,110,55.00,Fail
 
  ```
 

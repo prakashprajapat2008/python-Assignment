@@ -4,8 +4,18 @@ import csv
 with open("out.json", "r") as f:
     data = json.load(f)
 
-with open("employees.csv", "w", newline="") as f:
-    writer = csv.DictWriter(f, fieldnames=["id", "name", "department"])
+with open("report.csv", "w", newline="") as f:
+    writer = csv.writer(f)
+    writer.writerow(["name", "total", "average", "result"])
 
-    writer.writeheader()
-    writer.writerows(data)
+    for student in data:
+        marks = list(student["marks"].values())
+        total = sum(marks)
+        avg = total / len(marks)
+
+        if all(m >= 40 for m in marks):
+            result = "Pass"
+        else:
+            result = "Fail"
+
+        writer.writerow([student["name"], total, f"{avg:.2f}", result])
