@@ -561,8 +561,7 @@ id,name,department
 
 index.py
 
-import json
-import csv
+import json, csv
 
 with open("out.json", "r") as f:
     data = json.load(f)
