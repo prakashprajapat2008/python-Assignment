@@ -509,8 +509,7 @@ Neha,92
 
 index.py
 
-import csv
-import json
+import csv, json
 
 with open("dev.csv", "r") as f:
     data = list(csv.DictReader(f))
