@@ -3267,3 +3267,23 @@
 # except ValueError:
 #     print("Please enter a valid integer.")
 # print("Program finished")
+
+
+# import calendar
+# print(calendar.month(2026, 12))
+
+try:
+    n1 = int(input("Enter a number: "))
+    n = int(input("Enter Your Number => "))
+    result = n1 + n
+    a = n1 + n / 2
+
+except ValueError:
+    print("Invalid input")
+except ZeroDivisionError:
+    print("Cannot divide by zero")
+else:
+    print("Result:", result)
+    print("A => ",a)
+finally:
+    print("Finished")
