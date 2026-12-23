@@ -3457,12 +3457,218 @@
 # print("Uppercase :- ", u)
 # print("Lowercase :- ", l)
 
-t = 0
-b = []
-for i in range(1,5):
-    s = int(input("Enter Your sales :- "))
-    b.append(s)
+# t = 0
+# b = []
+# for i in range(1,5):
+#     s = int(input("Enter Your sales :- "))
+#     b.append(s)
+# print(b)
+# for i in b:
+#     t += i
+# print("Total = ", t)
+
+
+# e = 0
+# o = 0
+# b = []
+# for i in range(1, 7):
+#     s = int(input("Enter Your sales: "))
+#     b.append(s)
+# print(b)
+# for i in b:
+#     if i % 2 == 0:
+#         e += 1
+#     else:
+#         o += 1
+# print("Even =", e)
+# print("Odd =", o)
+
+# t = 0
+# b = []
+# for i in range(1, 7):
+#     s = int(input("Enter Your sales: "))
+#     b.append(s)
+# print(b)
+# for i in b:
+#     if i == 4:
+#         t += 1
+# print("Count =", t)
+
+# m = 0
+# d = 0
+# b = []
+# for i in range(1, 7):
+#     s = int(input("Enter Your sales: "))
+#     b.append(s)
+# print(b)
+# for i in b:
+#     c = b.count(i)
+#     if c > d:
+#         d = c
+#         m = i
+# print("Most visitors =", m)
+# print("Days =", d)
+
+# t = 0
+# b = []
+# for i in range(1, 6):
+#     s = int(input("Enter Your sales: "))
+#     b.append(s)
+# print(b)
+# m = 0
+# for i in b:
+#     if i > m:
+#         m = i
+#         t += 1
+# print("Longest jump =", m)
+# print("Count =", t)
+
+# c = 0
+# b = set()
+# for i in range(1, 6):
+#     s = str(input("Enter Your sales: "))
+#     b.add(s)
+# print(b)
+# for i in b:
+#         c += 1
+# print("cities =",c)
+
+# b = set()
+# for i in range(1, 5):
+#     s = int(input("Enter Your sales :- "))
+#     b.add(s)
+# print(b)
+# m = int(input("Enter Your Value :- "))
+# if m in b:
+#     print("Booked")
+
+# b = set()
+# c = 0
+# for i in range(1, 8):
+#     s = int(input("Enter Barcode :- "))
+#     b.add(s)
+# print(b)
+# for i in b:
+#     c += 1
+# print("Readers =", c)
+
+# b = set()
+# for i in range(1, 5):
+#     s = int(input("Enter Your set :- "))
+#     b.add(s)
+# print(b)
+# p = int(input("Enter Your Value :- "))
+# if p in b:
+#     print("Not Pending")
+# else:
+#     print("Pending")
+
+# b = {}
+# for i in range(1,4):
+#     k = str(input("Enter You Key :- "))
+#     v = int(input("Enter Your Value :- "))
+#     b[k] = v
+# print(b)
+# n = input("Enter Your Name :- ")
+# if n in b:
+#     print(b[n])
+
+# b = {}
+# for i in range(1,4):
+#     k = str(input("Enter You Key :- "))
+#     v = int(input("Enter Your Value :- "))
+#     b[k] = v
+# print(b)
+# n = input("Enter Your Name :- ")
+# if n in b:
+#     print(b[n])
+# else:
+#     print("Not Found")
+
+# b = {}
+# for i in range(1,4):
+#     k = str(input("Enter You Key :- "))
+#     v = int(input("Enter Your Value :- "))
+#     b[k] = v
+# print(b)
+# n = input("Enter Your Name :- ")
+# v = int(input("Enter Your Number :- "))
+# if n in b:
+#     s = (b[n])
+#     print("pencil =",s+v)
+
+# b = {}
+# for i in range(1, 7):
+#     v = input("Enter Your Name :- ")
+#     if v in b:
+#         b[v] += 1
+#     else:
+#         b[v] = 1
+# print(b)
+# for i in b:
+#     print(i, "=", b[i])
+
+# b = {}
+# for i in range(1, 7):
+#     v = input("Enter Name :- ")
+#     if v in b:
+#         b[v] += 1
+#     else:
+#         b[v] = 1
+# n = input("Enter Your Name :- ")
+# if n in b:
+#     print("Votes =", b[n])
+
+# b = ()
+# for i in range(1, 5):
+#     v = input("Enter Your Number :- ")
+#     b = b + (v,)
+# print(b)
+# print("First =", b[0])
+# print("Last =", b[-1])
+
+# b = ()
+# for i in range(1, 4):
+#     v = input("Enter Your Number :- ")
+#     b = b + (v,)
+# print(b)
+# print("Day =", b[0])
+# print("Month =", b[1])
+# print("Year =", b[-1])
+
+# b = ()
+# for i in range(1, 2):
+#     d = input("Enter Your Day :- ")
+#     m = input("Enter Your Month :- ")
+#     y = input("Enter Your Year :- ")
+#     b = b + (d,) + (m,) + (y,)
+# print(b)
+# print("Day =", b[0])
+# print("Month =", b[1])
+# print("Year =", b[-1])
+
+# b = ()
+# for i in range(1, 7):
+#     v = input("Enter Your Number :- ")
+#     b = b + (v,)
+# print(b)
+# print("Pairs =", b.count("8"))
+
+# b = ()
+# for i in range(1, 5):
+#     v = input("Enter Your Number :- ")
+#     b = b + (v,)
+# print(b)
+# print("Index =", b.index("40"))
+
+b = ()
+for i in range(1, 6):
+    v = int(input("Enter Your Number: "))
+    b = b + (v,)
 print(b)
+s = b[0]
 for i in b:
-    t += i
-print("Total = ", t)
+    if i < s:
+        s = i
+print("Shortest time =", s)
+print("Deliveries =", b.count(s))

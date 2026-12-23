@@ -325,9 +325,11 @@ print("Total = ", t)
 
 =>
 
+Enter Your sales :- 120
 Enter Your sales :- 80
+Enter Your sales :- 50
 Enter Your sales :- 100
-[120, 50, 80, 100]
+[120, 80, 50, 100]
 Total =  350
 
  ```
@@ -352,11 +354,32 @@ Odd = 2
 **Your output:**
 
 ```python 
-
+e = 0
+o = 0
+b = []
+for i in range(1, 7):
+    s = int(input("Enter Your sales: "))
+    b.append(s)
+print(b)
+for i in b:
+    if i % 2 == 0:
+        e += 1
+    else:
+        o += 1
+print("Even =", e)
+print("Odd =", o)
 
 =>
 
-
+Enter Your sales: 0
+Enter Your sales: 3
+Enter Your sales: 8
+Enter Your sales: 5
+Enter Your sales: 10
+Enter Your sales: 12
+[0, 3, 8, 5, 10, 12]
+Even = 4
+Odd = 2
 
  ```
 
@@ -380,11 +403,27 @@ Count = 3
 **Your output:**
 
 ```python 
-
+t = 0
+b = []
+for i in range(1, 7):
+    s = int(input("Enter Your sales: "))
+    b.append(s)
+print(b)
+for i in b:
+    if i == 4:
+        t += 1
+print("Count =", t)
 
 =>
 
-
+Enter Your sales: 4
+Enter Your sales: 2
+Enter Your sales: 4
+Enter Your sales: 7
+Enter Your sales: 4
+Enter Your sales: 8
+[4, 2, 4, 7, 4, 8]
+Count = 3
 
  ```
 
@@ -409,11 +448,48 @@ Difference = 12
 **Your output:**
 
 ```python 
+h = 0
+l = 0
+b = []
+for i in range(1, 6):
+    s = int(input("Enter Your sales: "))
+    b.append(s)
+print(b)
+for i in b:
+    if i > h:
+        h = i
+    if i < l:
+        l = i
+print("Highest =", h)
+print("Lowest =", l)
+print("Difference =", h - l)
 
+AND-----------------------------------------------
+
+h = 0
+l = 0
+b = []
+for i in range(1, 6):
+    s = int(input("Enter Your sales: "))
+    b.append(s)
+print(b)
+h = max(b)
+l = min(b)
+print("Highest =", h)
+print("Lowest =", l)
+print("Difference =", h - l)
 
 =>
 
-
+Enter Your sales: -3
+Enter Your sales: 4
+Enter Your sales: 0
+Enter Your sales: 9
+Enter Your sales: -1
+[-3, 4, 0, 9, -1]
+Highest = 9
+Lowest = -3
+Difference = 12
 
  ```
 
@@ -437,11 +513,32 @@ Days = 3
 **Your output:**
 
 ```python 
-
+m = 0
+d = 0
+b = []
+for i in range(1, 7):
+    s = int(input("Enter Your sales: "))
+    b.append(s)
+print(b)
+for i in b:
+    c = b.count(i)
+    if c > d:
+        d = c
+        m = i
+print("Most visitors =", m)
+print("Days =", d)
 
 =>
 
-
+Enter Your sales: 18
+Enter Your sales: 24
+Enter Your sales: 21
+Enter Your sales: 24
+Enter Your sales: 19
+Enter Your sales: 24
+[18, 24, 1, 24, 1, 24]
+Most visitors = 24
+Days = 3
 
  ```
 
@@ -465,11 +562,28 @@ Tickets = 2
 **Your output:**
 
 ```python 
-
+t = 0
+b = []
+for i in range(1, 6):
+    s = int(input("Enter Your sales: "))
+    b.append(s)
+print(b)
+for i in b:
+    if i == 120:
+        t += 1
+print("Lowest price =",b[1])
+print("Tickets =", t)
 
 =>
 
-
+Enter Your sales: 150
+Enter Your sales: 120
+Enter Your sales: 180
+Enter Your sales: 120
+Enter Your sales: 160
+[150, 120, 180, 120, 160]
+Lowest price = 120
+Tickets = 2
 
  ```
 
@@ -493,11 +607,30 @@ Count = 2
 **Your output:**
 
 ```python 
-
+t = 0
+b = []
+for i in range(1, 6):
+    s = int(input("Enter Your sales: "))
+    b.append(s)
+print(b)
+m = 0
+for i in b:
+    if i > m:
+        m = i
+        t += 1
+print("Longest jump =", m)
+print("Count =", t)
 
 =>
 
-
+Enter Your sales: 145
+Enter Your sales: 160
+Enter Your sales: 155
+Enter Your sales: 160
+Enter Your sales: 148
+[145, 160, 155, 160, 148]
+Longest jump = 160
+Count = 2
 
  ```
 
@@ -521,11 +654,32 @@ Count = 3
 **Your output:**
 
 ```python 
-
+f = 0
+d = 0
+b = []
+for i in range(1, 7):
+    s = int(input("Enter Your sales: "))
+    b.append(s)
+print(b)
+for i in b:
+    c = b.count(i)
+    if c > d:
+        d = c
+        f = i
+print("Fastest time =", f)
+print("Count  =", d)
 
 =>
 
-
+Enter Your sales: 58
+Enter Your sales: 54
+Enter Your sales: 56
+Enter Your sales: 54
+Enter Your sales: 60
+Enter Your sales: 54
+[58, 54, 56, 54, 60, 54]
+Fastest time = 54
+Count  = 3
 
  ```
 
@@ -550,11 +704,21 @@ Read integers into a set. Print the distinct numbers in ascending order, separat
 **Your output:**
 
 ```python 
-
+b = set()
+for i in range(1, 7):
+    s = int(input("Enter Your sales: "))
+    b.add(s)
+print(b)
 
 =>
 
-
+Enter Your sales: 1
+Enter Your sales: 3
+Enter Your sales: 5
+Enter Your sales: 9
+Enter Your sales: 3
+Enter Your sales: 9
+{1, 3, 5, 9}
 
  ```
 
@@ -577,11 +741,25 @@ Cities = 3
 **Your output:**
 
 ```python 
-
+c = 0
+b = set()
+for i in range(1, 6):
+    s = str(input("Enter Your sales: "))
+    b.add(s)
+print(b)
+for i in b:
+        c += 1
+print("cities =",c)
 
 =>
 
-
+Enter Your sales: Pune   
+Enter Your sales: Surat
+Enter Your sales: Pune
+Enter Your sales: Kalol
+Enter Your sales: Surat
+{'Surat', 'Pune', 'Kalol'}
+cities = 3
 
  ```
 
@@ -605,11 +783,24 @@ Booked
 **Your output:**
 
 ```python 
-
+b = set()
+for i in range(1, 5):
+    s = int(input("Enter Your sales :- "))
+    b.add(s)
+print(b)
+m = int(input("Enter Your Value :- "))
+if m in b:
+    print("Booked")
 
 =>
 
-
+Enter Your sales :- 5
+Enter Your sales :- 9
+Enter Your sales :- 12
+Enter Your sales :- 15
+{9, 12, 5, 15}
+Enter Your Value :- 9
+Booked
 
  ```
 
@@ -632,11 +823,25 @@ Repeat scans = 3
 **Your output:**
 
 ```python 
-
+b = set()
+c = 0
+for i in range(1, 7):
+    s = int(input("Enter Barcode :- "))
+    if s in b:
+        c += 1
+    else:
+        b.add(s)
+print("Repeat scans =", c)
 
 =>
 
-
+Enter Barcode :- 10
+Enter Barcode :- 20
+Enter Barcode :- 10
+Enter Barcode :- 10
+Enter Barcode :- 30
+Enter Barcode :- 20
+Repeat scans = 3
 
  ```
 
@@ -715,11 +920,27 @@ Readers = 5
 **Your output:**
 
 ```python 
-
+b = set()
+c = 0
+for i in range(1, 8):
+    s = int(input("Enter Barcode :- "))
+    b.add(s)
+print(b)
+for i in b:
+    c += 1
+print("Readers =", c)
 
 =>
 
-
+Enter Barcode :- 41
+Enter Barcode :- 42
+Enter Barcode :- 41
+Enter Barcode :- 43
+Enter Barcode :- 42
+Enter Barcode :- 44
+Enter Barcode :- 45
+{41, 42, 43, 44, 45}
+Readers = 5
 
  ```
 
@@ -743,11 +964,26 @@ Pending
 **Your output:**
 
 ```python 
-
+b = set()
+for i in range(1, 5):
+    s = int(input("Enter Your set :- "))
+    b.add(s)
+print(b)
+p = int(input("Enter Your Value :- "))
+if p in b:
+    print("Not Pending")
+else:
+    print("Pending")
 
 =>
 
-
+Enter Your set :- 701
+Enter Your set :- 703
+Enter Your set :- 707
+Enter Your set :- 709
+{709, 707, 701, 703}
+Enter Your Value :- 705
+Pending
 
  ```
 
@@ -774,11 +1010,27 @@ Neha
 **Your output:**
 
 ```python 
-
+b = {}
+for i in range(1,4):
+    k = str(input("Enter You Key :- "))
+    v = int(input("Enter Your Value :- "))
+    b[k] = v
+print(b)
+n = input("Enter Your Name :- ")
+if n in b:
+    print(b[n])
 
 =>
 
-
+Enter You Key :- Riya
+Enter Your Value :- 78
+Enter You Key :- Aman
+Enter Your Value :- 91
+Enter You Key :- Neha
+Enter Your Value :- 84
+{'Riya': 78, 'Aman': 91, 'Neha': 84}
+Enter Your Name :- Neha
+84
 
  ```
 
@@ -803,11 +1055,29 @@ Not found
 **Your output:**
 
 ```python 
-
+b = {}
+for i in range(1,4):
+    k = str(input("Enter You Key :- "))
+    v = int(input("Enter Your Value :- "))
+    b[k] = v
+print(b)
+n = input("Enter Your Name :- ")
+if n in b:
+    print(b[n])
+else:
+    print("Not Found")
 
 =>
 
-
+Enter You Key :- pen
+Enter Your Value :- 10
+Enter You Key :- file
+Enter Your Value :- 25
+Enter You Key :- bag
+Enter Your Value :- 400
+{'pen': 10, 'file': 25, 'bag': 400}
+Enter Your Name :- book
+Not Found
 
  ```
 
@@ -832,11 +1102,30 @@ pencil = 18
 **Your output:**
 
 ```python 
-
+b = {}
+for i in range(1,4):
+    k = str(input("Enter You Key :- "))
+    v = int(input("Enter Your Value :- "))
+    b[k] = v
+print(b)
+n = input("Enter Your Name :- ")
+v = int(input("Enter Your Number :- "))
+if n in b:
+    s = (b[n])
+    print("pencil =",s+v)
 
 =>
 
-
+Enter You Key :- pen
+Enter Your Value :- 8
+Enter You Key :- pencil
+Enter Your Value :- 12
+Enter You Key :- eraser
+Enter Your Value :- 5
+{'pen': 8, 'pencil': 12, 'eraser': 5}
+Enter Your Name :- pencil
+Enter Your Number :- 6
+pencil = 18
 
  ```
 
@@ -890,11 +1179,29 @@ green = 1
 **Your output:**
 
 ```python 
-
+b = {}
+for i in range(1, 7):
+    v = input("Enter Your Name :- ")
+    if v in b:
+        b[v] += 1
+    else:
+        b[v] = 1
+print(b)
+for i in b:
+    print(i, "=", b[i])
 
 =>
 
-
+Enter Your Name :- red
+Enter Your Name :- blue
+Enter Your Name :- red
+Enter Your Name :- green
+Enter Your Name :- blue
+Enter Your Name :- red
+{'red': 3, 'blue': 2, 'green': 1}
+red = 3
+blue = 2
+green = 1
 
  ```
 
@@ -918,11 +1225,27 @@ Votes = 2
 **Your output:**
 
 ```python 
-
+b = {}
+for i in range(1, 7):
+    v = input("Enter Name :- ")
+    if v in b:
+        b[v] += 1
+    else:
+        b[v] = 1
+n = input("Enter Your Name :- ")
+if n in b:
+    print("Votes =", b[n])
 
 =>
 
-
+Enter Name :- Asha
+Enter Name :- Ravi
+Enter Name :- Asha
+Enter Name :- Mira
+Enter Name :- Ravi
+Enter Name :- Asha
+Enter Your Name :- Ravi
+Votes = 2
 
  ```
 
@@ -948,11 +1271,23 @@ Last = 9
 **Your output:**
 
 ```python 
-
+b = ()
+for i in range(1, 5):
+    v = input("Enter Your Number :- ")
+    b = b + (v,)
+print(b)
+print("First =", b[0])
+print("Last =", b[-1])
 
 =>
 
-
+Enter Your Number :- 14
+Enter Your Number :- 8
+Enter Your Number :- 20
+Enter Your Number :- 9
+('14', '8', '20', '9')
+First = 14
+Last = 9
 
  ```
 
@@ -977,11 +1312,37 @@ Year = 2026
 **Your output:**
 
 ```python 
+b = ()
+for i in range(1, 4):
+    v = input("Enter Your Number :- ")
+    b = b + (v,)
+print(b)
+print("Day =", b[0])
+print("Month =", b[1])
+print("Year =", b[-1])
 
+AND
+
+b = ()
+for i in range(1, 2):
+    d = input("Enter Your Day :- ")
+    m = input("Enter Your Month :- ")
+    y = input("Enter Your Year :- ")
+    b = b + (d,) + (m,) + (y,)
+print(b)
+print("Day =", b[0])
+print("Month =", b[1])
+print("Year =", b[-1])
 
 =>
 
-
+Enter Your Number :- 15
+Enter Your Number :- 8
+Enter Your Number :- 2026
+('15', '8', '2026')
+Day = 15
+Month = 8
+Year = 2026
 
  ```
 
@@ -1004,11 +1365,22 @@ Read at least three integers into a tuple. Use slicing to print a tuple containi
 **Your output:**
 
 ```python 
-
+b = ()
+for i in range(1, 6):
+    v = input("Enter Your Number :- ")
+    b = b + (v,)
+print(b)
+print(b[0:3])
 
 =>
 
-
+Enter Your Number :- 4
+Enter Your Number :- 7
+Enter Your Number :- 2
+Enter Your Number :- 8
+Enter Your Number :- 9
+('4', '7', '2', '8', '9')
+('4', '7', '2')
 
  ```
 
@@ -1032,11 +1404,23 @@ Pairs = 3
 **Your output:**
 
 ```python 
-
+b = ()
+for i in range(1, 7):
+    v = input("Enter Your Number :- ")
+    b = b + (v,)
+print(b)
+print("Pairs =", b.count("8"))
 
 =>
 
-
+Enter Your Number :- 7
+Enter Your Number :- 8
+Enter Your Number :- 9
+Enter Your Number :- 8
+Enter Your Number :- 6
+Enter Your Number :- 8
+('7', '8', '9', '8', '6', '8')
+Pairs = 3
 
  ```
 
@@ -1060,11 +1444,21 @@ Index = 1
 **Your output:**
 
 ```python 
-
+b = ()
+for i in range(1, 5):
+    v = input("Enter Your Number :- ")
+    b = b + (v,)
+print(b)
+print("Index =", b.index("40"))
 
 =>
 
-
+Enter Your Number :- 20
+Enter Your Number :- 40
+Enter Your Number :- 60
+Enter Your Number :- 40
+('20', '40', '60', '40')
+Index = 1
 
  ```
 
@@ -1088,10 +1482,27 @@ Deliveries = 2
 **Your output:**
 
 ```python 
-
+b = ()
+for i in range(1, 6):
+    v = int(input("Enter Your Number: "))
+    b = b + (v,)
+print(b)
+s = b[0]
+for i in b:
+    if i < s:
+        s = i
+print("Shortest time =", s)
+print("Deliveries =", b.count(s))
 
 =>
 
-
+Enter Your Number: 32
+Enter Your Number: 25
+Enter Your Number: 29
+Enter Your Number: 25
+Enter Your Number: 31
+(32, 25, 29, 25, 31)
+Shortest time = 25
+Deliveries = 2
 
  ```
