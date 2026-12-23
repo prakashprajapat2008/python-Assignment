@@ -3424,14 +3424,45 @@
 #         c = c + 1
 # print("Vowels :- ", c)
 
-text = input("Enter Your Text :- ")
-u = 0
-l = 0
-for ch in text:
-    if ch.isupper():
-        u = u + 1
-    elif ch.islower():
-        l = l + 1
-print("Uppercase :- ", u)
-print("Lowercase :- ", l)
+# text = input("Enter Your Text :- ")
+# u = 0
+# l = 0
+# for ch in text:
+#     if ch.isupper():
+#         u = u + 1
+#     elif ch.islower():
+#         l = l + 1
+# print("Uppercase :- ", u)
+# print("Lowercase :- ", l)
 
+# text = input("Enter Your Text :- ")
+# v = 0
+# c = 0
+# for ch in text:
+#     if ch.lower() in "aeiou":
+#         v = v + 1
+#     elif ch.isalpha():
+#         c = c + 1
+# print("Vowels :- ", v)
+# print("Consonants :- ", c)
+
+# text = input("Enter Your Text :- ")
+# u = 0
+# l = 0
+# for ch in text:
+#     if ch.isupper():
+#         u = u + 1
+#     elif ch.islower():
+#         l = l + 1
+# print("Uppercase :- ", u)
+# print("Lowercase :- ", l)
+
+t = 0
+b = []
+for i in range(1,5):
+    s = int(input("Enter Your sales :- "))
+    b.append(s)
+print(b)
+for i in b:
+    t += i
+print("Total = ", t)
