@@ -3351,21 +3351,22 @@
 #     t += r
 # print("Total revenue :- ", t)
 
-# students = {
-#     "Aisha": {"Maths": 85, "Science": 96, "English": 78},
-#     "Rahul": {"Maths": 62, "Science": 58, "English": 70},
-#     "Meena": {"Maths": 95, "Science": 92, "English": 98}
-# }
+students = {
+    "Aisha": {"Maths": 85, "Science": 96, "English": 78},
+    "Rahul": {"Maths": 62, "Science": 58, "English": 70},
+    "Meena": {"Maths": 95, "Science": 92, "English": 98}
+}
 
-# for name, marks in students.items():
-#     print(name)
-#     for subject, score in marks.items():
-#         print(subject, ":-", score)
+for name, marks in students.items():
+    print(name)
+    for subject, score in marks.items():
+        print(subject, ":-", score)
 
-#     total = sum(marks.values())
-#     p = total / 3
-#     print("Total :- ", total)
-#     print(f"Percentage :- {p:.2f}%")
+    total = sum(marks.values())
+    p = total / 3
+    print("Total :- ", total)
+    print(f"Percentage :- {p:.2f}%")
+    print("====================================")
 
 # students = {
 #     "Aisha": {"Maths": 85, "Science": 96, "English": 78},
@@ -3383,10 +3384,10 @@
 # print("Topper :- ", t)
 # print("Total marks :- ", h)
 
-products = {"Pen": 15,"Notebook": 6,"Pencil": 25,"Eraser": 4,"Marker": 9}
-t = 0
-for i,j in products.items():
-    t += j
-    if j>10:
-        print(i,":",j)
-print("total_product :- ",t)
+# products = {"Pen": 15,"Notebook": 6,"Pencil": 25,"Eraser": 4,"Marker": 9}
+# t = 0
+# for i,j in products.items():
+#     t += j
+#     if j>10:
+#         print(i,":",j)
+# print("total_product :- ",t)
