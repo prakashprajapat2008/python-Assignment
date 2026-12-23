@@ -3272,18 +3272,121 @@
 # import calendar
 # print(calendar.month(2026, 12))
 
-try:
-    n1 = int(input("Enter a number: "))
-    n = int(input("Enter Your Number => "))
-    result = n1 + n
-    a = n1 + n / 2
+# try:
+#     n1 = int(input("Enter a number: "))
+#     n = int(input("Enter Your Number => "))
+#     result = n1 + n
+#     a = n1 + n / 2
 
-except ValueError:
-    print("Invalid input")
-except ZeroDivisionError:
-    print("Cannot divide by zero")
-else:
-    print("Result:", result)
-    print("A => ",a)
-finally:
-    print("Finished")
+# except ValueError:
+#     print("Invalid input")
+# except ZeroDivisionError:
+#     print("Cannot divide by zero")
+# else:
+#     print("Result:", result)
+#     print("A => ",a)
+# finally:
+#     print("Finished")
+
+# s = {"name":"Prakash Dev","roll_no":112603,"course":"B.Tach","city":"Nagaur"}
+# print(s.keys()) 
+# print(s.values())
+
+# c = {"India":"New Delhi","USA":"Washington, D.C.","Japan":"Tokyo","China":"Beijing","Russia":"Moscow"}
+# for i, j in c.items():
+#     print(f"The capital of {i} is New {j}.")
+
+
+# book = {"title": "Python Basics", "author": "R. Sharma", "price": 450}
+# print(book.get("author"))
+# print(book.get("price","Not Available."))
+
+
+# cart = {"Apple": 3,"Banana": 5,"Milk": 2,"Bread": 1}
+# print(cart)
+# cart.clear()
+# print(cart)
+
+# m = {"Python":99,"Html":80,"CSS":85,"JS":79,"Figma":90}
+# values = list(m.values())
+# total = sum(values)
+# average = total / len(values)
+
+# print("Total :- ", total)
+# print("Average :- ", average)
+# print("Highest :- ", max(values))
+# print("Lowest :- ", min(values))
+
+# p = {"Pen": 10,"Notebook": 50,"Bag": 700,"Bottle": 250}
+# key = input("Enter Your Key => ")
+# print(p.get(key,"Not Found"))
+
+# f = {"Apple": 120, "Banana": 50, "Mango": 90}
+# key = input("Enter Your Key => ")
+# print(f.get(key,"Fruit Not Found"))
+
+# e = {"Asha": 45000,"Ravi": 38000,"Neha": 52000,"Arjun": 40000,"Priya": 61000}
+# c = 0
+# for name, salary in e.items():
+#     if salary > 40000:
+#         print(name, salary)
+#         c = c + 1
+# print("Count :- ", c)
+
+# n = {"a": 11, "b": 24, "c": 37, "d": 48, "e": 50}
+# for key, value in n.items():
+#     if value % 2 == 0:
+#         print("Odd keys :- ",(key,value))
+#     else:
+#         print("Even keys :- ",(key,value))
+
+# 
+# price = {"Pen": 10, "Notebook": 50, "Bag": 700, "Bottle": 250}
+# quantity_sold = {"Pen": 120, "Notebook": 45, "Bag": 8, "Bottle": 20}
+# t = 0
+# for product, price in price.items():
+#     r = price * quantity_sold[product]
+#     print(product)
+#     print("revenue :- ", r)
+#     t += r
+# print("Total revenue :- ", t)
+
+# students = {
+#     "Aisha": {"Maths": 85, "Science": 96, "English": 78},
+#     "Rahul": {"Maths": 62, "Science": 58, "English": 70},
+#     "Meena": {"Maths": 95, "Science": 92, "English": 98}
+# }
+
+# for name, marks in students.items():
+#     print(name)
+#     for subject, score in marks.items():
+#         print(subject, ":-", score)
+
+#     total = sum(marks.values())
+#     p = total / 3
+#     print("Total :- ", total)
+#     print(f"Percentage :- {p:.2f}%")
+
+# students = {
+#     "Aisha": {"Maths": 85, "Science": 96, "English": 78},
+#     "Rahul": {"Maths": 62, "Science": 58, "English": 70},
+#     "Meena": {"Maths": 95, "Science": 92, "English": 98}
+# }
+
+# t = {}
+# h = 0
+# for name, marks in students.items():
+#     t = sum(marks.values())
+#     if t > h:
+#         h = t
+#         t = name
+# print("Topper :- ", t)
+# print("Total marks :- ", h)
+
+products = {"Pen": 15,"Notebook": 6,"Pencil": 25,"Eraser": 4,"Marker": 9}
+t = 0
+for i,j in products.items():
+    t += j
+    if j>10:
+        print(i,":",j)
+print("total_product :- ",t)
