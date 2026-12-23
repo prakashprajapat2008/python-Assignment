@@ -3351,22 +3351,22 @@
 #     t += r
 # print("Total revenue :- ", t)
 
-students = {
-    "Aisha": {"Maths": 85, "Science": 96, "English": 78},
-    "Rahul": {"Maths": 62, "Science": 58, "English": 70},
-    "Meena": {"Maths": 95, "Science": 92, "English": 98}
-}
+# students = {
+#     "Aisha": {"Maths": 85, "Science": 96, "English": 78},
+#     "Rahul": {"Maths": 62, "Science": 58, "English": 70},
+#     "Meena": {"Maths": 95, "Science": 92, "English": 98}
+# }
 
-for name, marks in students.items():
-    print(name)
-    for subject, score in marks.items():
-        print(subject, ":-", score)
+# for name, marks in students.items():
+#     print(name)
+#     for subject, score in marks.items():
+#         print(subject, ":-", score)
 
-    total = sum(marks.values())
-    p = total / 3
-    print("Total :- ", total)
-    print(f"Percentage :- {p:.2f}%")
-    print("====================================")
+#     total = sum(marks.values())
+#     p = total / 3
+#     print("Total :- ", total)
+#     print(f"Percentage :- {p:.2f}%")
+#     print("====================================")
 
 # students = {
 #     "Aisha": {"Maths": 85, "Science": 96, "English": 78},
@@ -3391,3 +3391,47 @@ for name, marks in students.items():
 #     if j>10:
 #         print(i,":",j)
 # print("total_product :- ",t)
+
+# text = input("Enter Your Letters :- ")
+# c = 0
+# for ch in text:
+#     if ch.isalpha():
+#         c = c + 1
+# print("Letters :- ", c)
+
+# text = input("Enter Your Text :- ")
+# d = 0
+# s = 0
+# for ch in text:
+#     if ch.isdigit():
+#         d += 1
+#     elif ch == " ":
+#         s += 1
+# print("Digits :- ", d)
+# print("Spaces :- ", s)
+
+# text = input("Enter Your Text :- ")
+# c = 0
+# for chr in text:
+#     if chr == "a":
+#         c = c + 1
+# print("Count a :- ", c)
+
+# text = input("Enter Your Text :- ")
+# c = 0
+# for chr in text:
+#     if chr in "AUEIO":
+#         c = c + 1
+# print("Vowels :- ", c)
+
+text = input("Enter Your Text :- ")
+u = 0
+l = 0
+for ch in text:
+    if ch.isupper():
+        u = u + 1
+    elif ch.islower():
+        l = l + 1
+print("Uppercase :- ", u)
+print("Lowercase :- ", l)
+
