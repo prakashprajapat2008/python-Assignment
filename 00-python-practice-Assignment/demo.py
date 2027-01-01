@@ -3735,3 +3735,78 @@ print("Days =", d)
 
 dict = {"name":"Prakash","age":18}
 print(dict["name"]) 
+
+
+number = str(int(input("Enter number:")))
+target = "420"
+found = False
+for i in range(len(number) - len(target) + 1):
+    a = 0
+    while a < len(target) and number[i+a] == target[a]:
+        a += 1
+    if a == len(target):
+        found = True
+        break
+if found:
+    print("Caught")
+else:
+    print("Escaped")
+
+
+
+n = input("Enter number: ")
+t = input("Enter target: ")
+found = False
+for i in range(len(n) - len(t) + 1):
+    a = 0
+    while a < len(t) and n[i+a] == t[a]:
+        a += 1
+    if a == len(t):
+        found = True
+        break
+if found:
+    print("Caught")
+else:
+    print("Escaped")
+
+
+n = int(input("Enter Your Number => "))
+while n > 0:
+    if n%1000==420:
+        print("Caught")
+        break
+    n = n // 10
+else:
+    print("Escaped")
+
+s = input("Enter Your String => ")
+result = ""
+for i in range(0, len(s), 2):
+    ch = s[i]
+    num = int(s[i+1])
+    result += ch * num
+print(result)
+
+
+s = input("Enter Your String => ")
+result = ""
+for i in range(len(s)):
+    if s[i].isdigit():
+        result += (s[i-1] * int(s[i]))
+else:
+    print(result) 
+
+
+
+def pal(s):
+    found = False
+    for i in range(len(s)):
+        for j in range(i+2, len(s)+1):
+            a = s[i:j]
+            if a == a[::-1]:
+                found = True
+    if found:
+        print("Yes")
+    else:
+        print("No")
+pal(input("Enter String :- "))
