@@ -3810,3 +3810,6 @@ def pal(s):
     else:
         print("No")
 pal(input("Enter String :- "))
+
+
+
